@@ -1,0 +1,54 @@
+:root {
+  --green: #1c8f4d;
+  --green-dark: #136c3a;
+  --gold: #f5c518;
+  --gold-dark: #c79200;
+  --bg: #10141a;
+  --card: #1b212b;
+  --feed: #151a22;
+  --text: #f4f6f8;
+  --muted: #9aa4b2;
+  --line: #2a3340;
+  --happy: #f4c430;
+  --health: #e55353;
+  --smarts: #4da3ff;
+  --looks: #ff7ab6;
+  --sans: 'Nunito', system-ui, sans-serif;
+  --display: 'Bangers', system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font: 16px/1.45 var(--sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a2430, var(--bg) 55%);
+}
+
+#root {
+  max-width: 440px;
+  margin: 0 auto;
+  min-height: 100svh;
+  background: var(--bg);
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
